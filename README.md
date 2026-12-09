@@ -56,8 +56,8 @@ Clone the repository and execute the pipeline sequentially from start to finish:
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com<YOUR-USERNAME>/BIOM5350-Fibroblast-Senescence-ECM.git
-cd BIOM5350-Fibroblast-Senescence-ECM
+git clone https://github.com
+cd BIOM5350-ECM-Remodeling-Aging-Fibroblasts
 
 # 2. Option A: Run the entire pipeline end-to-end with one command
 bash run_all.sh
