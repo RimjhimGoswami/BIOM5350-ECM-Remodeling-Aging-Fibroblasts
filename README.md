@@ -33,7 +33,9 @@ In cosmetic science, biomimetic peptides such as **Hexapeptide-9** (Gly-Pro-Gln-
 ├── figures/
 │   ├── Figure1_Display_Item_of_Merit.png              # 3-panel summary: PCA (A), Volcano plot (B), & GO enrichment (C)
 │   └── Figure2_ECM_Target_Heatmap_and_Coregulation.png # Z-score expression heatmap (A) & Pearson correlation matrix (B)
-└── docs_AI_Implementation/                                              # Analytic Implementation Plan, Human+AI Governance, & Prompt Log
+└── docs_AI_Implementation/
+    ├── BIOM5350_AI_Implementation_Plan.pdf           # Analytic Implementation Plan & Human+AI Governance
+    └── BIOM5350_Prompt_Output_Log.pdf                # Complete AI Prompt & Output Log
 ```
 
 ---
