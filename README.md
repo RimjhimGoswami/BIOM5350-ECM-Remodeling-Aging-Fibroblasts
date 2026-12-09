@@ -2,7 +2,7 @@
 
 **Author:** Rimjhim Goswami  
 **Course:** BIOM/CIS/MTR 5350 — Final Project  
-**Dataset:** NCBI GEO Accession [`GSE63577`](https://nih.gov) (Marthandan et al., 2016)
+**Dataset:** NCBI GEO Accession [`GSE63577`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63577) (Marthandan et al., 2016)
 
 ---
 
