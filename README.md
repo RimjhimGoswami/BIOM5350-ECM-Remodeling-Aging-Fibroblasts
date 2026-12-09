@@ -17,6 +17,7 @@ In cosmetic science, biomimetic peptides such as **Hexapeptide-9** (Gly-Pro-Gln-
 ├── run_all.sh                                         # Master end-to-end sequential execution script
 ├── .gitignore                                         # Excludes raw downloaded archives (data/) from version control
 ├── analysis_walkthrough.ipynb                         # Self-contained Jupyter Notebook displaying tables & figures inline
+├── BIOM5350_Final_Project_Writeup.pdf               # Complete project write-up, figures, and Appendix A
 ├── scripts/
 │   ├── 01_download.py                                 # Programmatically retrieves GSE63577 counts & metadata from NCBI FTP
 │   ├── 02_deseq2.R                                    # Filters low counts & runs DESeq2 (~ cell_line + condition, FDR < 0.05)
@@ -25,7 +26,7 @@ In cosmetic science, biomimetic peptides such as **Hexapeptide-9** (Gly-Pro-Gln-
 │   └── build_notebook.py                              # Compiles summary tables and figures into analysis_walkthrough.ipynb
 ├── results/
 │   ├── sample_metadata.csv                            # Cohort mapping (30 samples: 15 Young vs. 15 Senescent across 5 lines)
-│   ├── DESeq2_all_genes.csv                   # Full genome-wide differential expression results (19,364 genes)
+│   ├── DESeq2_all_genes.csv                         # Full genome-wide differential expression results (19,364 genes)
 │   ├── ECM_collagen_MMP_targets.csv                   # Exact DESeq2 statistics for target collagens, MMPs, & senescence controls
 │   ├── vst_normalized_counts.csv                      # Variance-stabilized expression matrix used for PCA & heatmaps
 │   ├── GO_BP_downregulated_in_aging.csv               # Enriched GO Biological Processes among downregulated DEGs
